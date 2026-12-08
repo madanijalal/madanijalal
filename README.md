@@ -5,7 +5,7 @@
   <a href="https://madanijalal.github.io"><img src="https://img.shields.io/badge/Portfolio-madanijalal.github.io-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
   <a href="https://linkedin.com/in/madani-jalal"><img src="https://img.shields.io/badge/LinkedIn-madani--jalal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <a href="mailto:madanijalal2004@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://wa.me/212716810358"><img src="https://img.shields.io/badge/WhatsApp-+212%20716%20810%20358-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
+  <a href="https://wa.me/212649904267"><img src="https://img.shields.io/badge/WhatsApp-Contact-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
 </p>
 
 ---
@@ -17,7 +17,6 @@
 - 🔐 En formation continue en **cybersécurité** et **IA appliquée**
 - 🎓 Google IT Support (2021) · Harvard CS50 Web Programming (2021)
 - 🌍 Arabe · Français · Anglais technique
-- 📄 CV sur demande : madanijalal2004@gmail.com
 
 ### 🚀 Projets
 | Projet | Description | Stack |
