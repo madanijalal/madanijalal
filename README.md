@@ -1,0 +1,60 @@
+<h1 align="center">Salam 👋, je suis Jalal Madani</h1>
+<h3 align="center">Responsable Informatique · Développeur Full-Stack · Cybersécurité — Meknès, Maroc 🇲🇦</h3>
+
+<p align="center">
+  <a href="https://madanijalal.github.io"><img src="https://img.shields.io/badge/Portfolio-madanijalal.github.io-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/madani-jalal"><img src="https://img.shields.io/badge/LinkedIn-madani--jalal-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:madanijalal2004@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
+
+---
+
+### 🧑‍💻 À propos
+- 🏭 **Responsable informatique** dans l'industrie depuis 2016 (infrastructure, réseaux, ERP, sécurité)
+- 🛠️ +18 ans d'expérience terrain : maintenance, support, SAV, administration systèmes
+- 🚀 Éditeur de logiciels de gestion pour commerces et PME marocaines (**FASTCOM**, **FASTCHEQUE**)
+- 🔐 En formation continue en **cybersécurité** et **IA appliquée**
+- 🎓 Google IT Support (2021) · Harvard CS50 Web Programming (2021)
+
+### 🚀 Projets
+| Projet | Description | Stack |
+|---|---|---|
+| **[FASTCOM](https://fastcom.site)** | Logiciel de gestion commerciale (local, réseau, web) — fonctionne hors-ligne, synchronisation cloud, consultation mobile, module chantier | JavaScript · IndexedDB · PHP 8 · SQLite · Electron |
+| **[FASTCHEQUE](https://fastcheque.site)** | Impression de chèques compatible avec toutes les banques marocaines | JavaScript · Desktop |
+| **ERP Web IA** | ERP web avec assistant IA intégré : clients, ventes/commandes, stock, export CSV, mode démo | Python · FastAPI · Oracle · HTML/CSS/JS |
+| **PROVI-IT** | Gestion du parc informatique et du support IT (tickets, inventaire) | Node.js · Express |
+| **Supervision ERP ↔ Formulation** | Supervision des flux Sage X3 ↔ Nutriciel, détection d'anomalies et de réceptions manquantes | Python · Flask · SQL Server |
+| **CertifPro** | SaaS de génération de certificats, éditeur visuel drag-and-drop, export PDF, interface FR/AR | PHP · MySQL · Fabric.js |
+| **Modules Odoo** | Développement de modules personnalisés et administration Odoo | Python · Odoo · PostgreSQL |
+| **FASTAI Cyber Security** 🚧 | Module IA d'assistance en cybersécurité (en cours) | Python · IA |
+
+### 🛡️ Infrastructure & Sécurité
+Active Directory & GPO · FortiGate · segmentation VLAN · Cisco / HP · Microsoft 365 & Intune · Defender for Business (EDR) · VMware ESXi · Windows Server 2012/2019 · Sauvegardes 3-2-1 & snapshots immuables (Synology) · Réponse à incident ransomware
+
+### 🧰 Compétences
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flask-000000?logo=flask&logoColor=white"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white"/>
+<img src="https://img.shields.io/badge/Oracle-F80000?logo=oracle&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Odoo-714B67?logo=odoo&logoColor=white"/>
+<img src="https://img.shields.io/badge/Windows%20Server-0078D6?logo=windows&logoColor=white"/>
+<img src="https://img.shields.io/badge/Fortinet-EE3124?logo=fortinet&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cisco-1BA0D7?logo=cisco&logoColor=white"/>
+<img src="https://img.shields.io/badge/VMware-607078?logo=vmware&logoColor=white"/>
+<img src="https://img.shields.io/badge/PowerShell-5391FE?logo=powershell&logoColor=white"/>
+</p>
+
+### 📊 Statistiques
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=madanijalal&show_icons=true&theme=tokyonight"/>
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=madanijalal&layout=compact&theme=tokyonight"/>
+</p>
