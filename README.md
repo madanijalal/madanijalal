@@ -12,8 +12,8 @@
 
 ### 🧑‍💻 À propos
 - 🏭 **Informaticien** en site industriel : support utilisateurs, Active Directory, réseaux, ERP, sécurité
-- 🛠️ **20 ans d'expérience** depuis 2006 : maintenance, support, SAV, administration systèmes
-- 🚀 Éditeur de logiciels pour commerces et PME marocaines : **+1 200 clients** au Maroc (**FASTCOM**, **FASTCHEQUE**)
+- 🛠️ **Plus de 21 ans d'expérience** : maintenance, support, administration systèmes et réseaux, développement
+- 🚀 Éditeur de logiciels pour commerces et PME marocaines : **+1 200 clients** au Maroc (**FASTCOM**, **FASTCHEQUE**, **TASRIHI**, **FASTRH**, **FASTSTOCK**, **FASTBUDGET**, **FASTREPAR**)
 - 🔐 En formation continue en **cybersécurité** et **IA appliquée**
 - 🎓 Google IT Support (2021) · Harvard CS50 Web Programming (2021)
 - 🌍 Arabe · Français · Anglais technique
@@ -25,6 +25,10 @@
 | **[FASTCOM](https://fastcom.site)** · +500 clients | Logiciel de gestion commerciale (factures, stock, clients, crédit, achats, production, comptabilité) en versions locale, réseau et web — hors-ligne, synchronisation cloud, consultation mobile | JavaScript · IndexedDB · PHP 8 · SQLite · Electron |
 | **[FASTCHEQUE](https://fastcheque.site)** · +700 clients | Impression de chèques et LCN pour toutes les banques marocaines (+40 modèles), montant en lettres AR/FR, assistant IA en darija, suivi des échéances et loi 69-21 | Windows · IA · Hors-ligne |
 | **TASRIHI** | Télédéclarations DGI : génère depuis Excel les fichiers XML EDI SIMPL (TVA, retenue à la source, IR salaires, liasse fiscale IS, délais de paiement loi 69-21…), validés XSD, contrôles et rappels d'échéances, 100 % local | Electron · React · TypeScript · Vite · Tailwind |
+| **FASTRH** | RH et paie marocaine : employés, congés, bulletins, CNSS / AMO / IR | React · TypeScript · Electron |
+| **FASTSTOCK** | Gestion de stock et d'inventaire multi-dépôts, codes-barres | React · TypeScript · Electron |
+| **FASTBUDGET** | Gestion de budget et prévision de trésorerie | React · TypeScript · Electron |
+| **FASTREPAR** | Gestion d'atelier de réparation électronique, caisse, WhatsApp | React · TypeScript · Electron |
 | **ERP Web IA** | ERP web avec assistant IA intégré : clients, ventes/commandes, stock, export CSV, mode démo | Python · FastAPI · Oracle · HTML/CSS/JS |
 | **PROVI-IT** | Gestion du parc informatique et du support IT (tickets, inventaire) | Node.js · Express |
 | **Supervision ERP ↔ Formulation** | Supervision des flux Sage X3 ↔ Nutriciel, détection d'anomalies et de réceptions manquantes | Python · Flask · SQL Server |
