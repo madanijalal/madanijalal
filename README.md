@@ -1,5 +1,5 @@
 <h1 align="center">Salam 👋, je suis Jalal Madani</h1>
-<h3 align="center">Informaticien · Développeur Full-Stack · Cybersécurité — Meknès, Maroc 🇲🇦</h3>
+<h3 align="center">Logiciels de gestion pour entreprises marocaines · Informaticien · Développeur Full-Stack · Cybersécurité — Meknès, Maroc 🇲🇦</h3>
 
 <p align="center">
   <a href="https://madanijalal.github.io"><img src="https://img.shields.io/badge/Portfolio-madanijalal.github.io-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
@@ -30,8 +30,8 @@
 | **FASTBUDGET** | Gestion de budget et prévision de trésorerie | React · TypeScript · Electron |
 | **FASTREPAR** | Gestion d'atelier de réparation électronique, caisse, WhatsApp | React · TypeScript · Electron |
 | **ERP Web IA** | ERP web avec assistant IA intégré : clients, ventes/commandes, stock, export CSV, mode démo | Python · FastAPI · Oracle · HTML/CSS/JS |
-| **PROVI-IT** | Gestion du parc informatique et du support IT (tickets, inventaire) | Node.js · Express |
-| **Supervision ERP ↔ Formulation** | Supervision des flux Sage X3 ↔ Nutriciel, détection d'anomalies et de réceptions manquantes | Python · Flask · SQL Server |
+| **Gestion de parc informatique** | Inventaire du matériel, demandes d'assistance et suivi des interventions IT | Node.js · Express |
+| **Supervision de flux ERP** | Contrôle des échanges entre un ERP et un logiciel métier, détection d'anomalies et de réceptions manquantes | Python · Flask · SQL Server |
 | **CertifPro** | SaaS de génération de certificats, éditeur visuel drag-and-drop, export PDF, interface FR/AR | PHP · MySQL · Fabric.js |
 | **Modules Odoo** | Développement de modules personnalisés et administration Odoo | Python · Odoo · PostgreSQL |
 | **FASTAI Cyber Security** 🚧 | Module IA d'assistance en cybersécurité (en cours) | Python · IA |
