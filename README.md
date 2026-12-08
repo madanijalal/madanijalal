@@ -1,5 +1,5 @@
 <h1 align="center">Salam 👋, je suis Jalal Madani</h1>
-<h3 align="center">Responsable Informatique · Développeur Full-Stack · Cybersécurité — Meknès, Maroc 🇲🇦</h3>
+<h3 align="center">Informaticien · Développeur Full-Stack · Cybersécurité — Meknès, Maroc 🇲🇦</h3>
 
 <p align="center">
   <a href="https://madanijalal.github.io"><img src="https://img.shields.io/badge/Portfolio-madanijalal.github.io-0ea5e9?style=for-the-badge&logo=githubpages&logoColor=white"/></a>
@@ -10,11 +10,13 @@
 ---
 
 ### 🧑‍💻 À propos
-- 🏭 **Responsable informatique** dans l'industrie depuis 2016 (infrastructure, réseaux, ERP, sécurité)
-- 🛠️ +18 ans d'expérience terrain : maintenance, support, SAV, administration systèmes
+- 🏭 **Informaticien** en site industriel : support utilisateurs, Active Directory, réseaux, ERP, sécurité
+- 🛠️ **20 ans d'expérience** depuis 2006 : maintenance, support, SAV, administration systèmes
 - 🚀 Éditeur de logiciels pour commerces et PME marocaines : **+1 200 clients** au Maroc (**FASTCOM**, **FASTCHEQUE**)
 - 🔐 En formation continue en **cybersécurité** et **IA appliquée**
 - 🎓 Google IT Support (2021) · Harvard CS50 Web Programming (2021)
+- 🌍 Arabe · Français · Anglais technique
+- 📄 CV sur demande : madanijalal2004@gmail.com
 
 ### 🚀 Projets
 | Projet | Description | Stack |
