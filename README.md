@@ -24,6 +24,7 @@
 |---|---|---|
 | **[FASTCOM](https://fastcom.site)** · +500 clients | Logiciel de gestion commerciale (factures, stock, clients, crédit, achats, production, comptabilité) en versions locale, réseau et web — hors-ligne, synchronisation cloud, consultation mobile | JavaScript · IndexedDB · PHP 8 · SQLite · Electron |
 | **[FASTCHEQUE](https://fastcheque.site)** · +700 clients | Impression de chèques et LCN pour toutes les banques marocaines (+40 modèles), montant en lettres AR/FR, assistant IA en darija, suivi des échéances et loi 69-21 | Windows · IA · Hors-ligne |
+| **TASRIHI** | Télédéclarations DGI : génère depuis Excel les fichiers XML EDI SIMPL (TVA, retenue à la source, IR salaires, liasse fiscale IS, délais de paiement loi 69-21…), validés XSD, contrôles et rappels d'échéances, 100 % local | Electron · React · TypeScript · Vite · Tailwind |
 | **ERP Web IA** | ERP web avec assistant IA intégré : clients, ventes/commandes, stock, export CSV, mode démo | Python · FastAPI · Oracle · HTML/CSS/JS |
 | **PROVI-IT** | Gestion du parc informatique et du support IT (tickets, inventaire) | Node.js · Express |
 | **Supervision ERP ↔ Formulation** | Supervision des flux Sage X3 ↔ Nutriciel, détection d'anomalies et de réceptions manquantes | Python · Flask · SQL Server |
