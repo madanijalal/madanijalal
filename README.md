@@ -12,15 +12,15 @@
 ### 🧑‍💻 À propos
 - 🏭 **Responsable informatique** dans l'industrie depuis 2016 (infrastructure, réseaux, ERP, sécurité)
 - 🛠️ +18 ans d'expérience terrain : maintenance, support, SAV, administration systèmes
-- 🚀 Éditeur de logiciels de gestion pour commerces et PME marocaines (**FASTCOM**, **FASTCHEQUE**)
+- 🚀 Éditeur de logiciels pour commerces et PME marocaines : **+1 200 clients** au Maroc (**FASTCOM**, **FASTCHEQUE**)
 - 🔐 En formation continue en **cybersécurité** et **IA appliquée**
 - 🎓 Google IT Support (2021) · Harvard CS50 Web Programming (2021)
 
 ### 🚀 Projets
 | Projet | Description | Stack |
 |---|---|---|
-| **[FASTCOM](https://fastcom.site)** | Logiciel de gestion commerciale (local, réseau, web) — fonctionne hors-ligne, synchronisation cloud, consultation mobile, module chantier | JavaScript · IndexedDB · PHP 8 · SQLite · Electron |
-| **[FASTCHEQUE](https://fastcheque.site)** | Impression de chèques compatible avec toutes les banques marocaines | JavaScript · Desktop |
+| **[FASTCOM](https://fastcom.site)** · +500 clients | Logiciel de gestion commerciale (factures, stock, clients, crédit, achats, production, comptabilité) en versions locale, réseau et web — hors-ligne, synchronisation cloud, consultation mobile | JavaScript · IndexedDB · PHP 8 · SQLite · Electron |
+| **[FASTCHEQUE](https://fastcheque.site)** · +700 clients | Impression de chèques et LCN pour toutes les banques marocaines (+40 modèles), montant en lettres AR/FR, assistant IA en darija, suivi des échéances et loi 69-21 | Windows · IA · Hors-ligne |
 | **ERP Web IA** | ERP web avec assistant IA intégré : clients, ventes/commandes, stock, export CSV, mode démo | Python · FastAPI · Oracle · HTML/CSS/JS |
 | **PROVI-IT** | Gestion du parc informatique et du support IT (tickets, inventaire) | Node.js · Express |
 | **Supervision ERP ↔ Formulation** | Supervision des flux Sage X3 ↔ Nutriciel, détection d'anomalies et de réceptions manquantes | Python · Flask · SQL Server |
